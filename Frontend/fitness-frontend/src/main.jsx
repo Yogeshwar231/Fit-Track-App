@@ -1,0 +1,16 @@
+import { AuthProvider } from "react-oauth2-code-pkce";
+import ReactDOM from "react-dom/client";
+import { Provider } from "react-redux";
+import { store } from "./store/store";
+import { authConfig } from "./store/authConfig";
+import App from "./App";
+
+// As of React 18
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(
+  <AuthProvider authConfig={authConfig}>
+    <Provider store={store}>
+      <App />
+    </Provider>
+  </AuthProvider>,
+);
