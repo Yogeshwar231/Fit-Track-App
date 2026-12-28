@@ -20,7 +20,6 @@ import lombok.RequiredArgsConstructor;
 
 @Builder
 @Service
-@RequiredArgsConstructor
 public class ActivityService {
 
 	@Autowired
