@@ -14,11 +14,6 @@ import com.demo.dto.ActivityResponse;
 import com.demo.model.Activity;
 import com.demo.reository.ActivityRepository;
 
-import lombok.Builder;
-import lombok.RequiredArgsConstructor;
-
-
-@Builder
 @Service
 public class ActivityService {
 
